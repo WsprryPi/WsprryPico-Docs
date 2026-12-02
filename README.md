@@ -1,10 +1,13 @@
-# WsprryPico operator handbook
+# WsprryPico documentation
 
-[Read the handbook](https://wsprrypico.readthedocs.io/en/devel/) for Raspberry Pi Pico 2 W hardware, firmware installation, station configuration, scheduling, and recovery. The [firmware and engineering repository](https://github.com/WsprryPi/WsprryPico) contains the transmitter source and downloadable releases.
+This repository contains the source for the [WsprryPico](https://github.com/WsprryPi/WsprryPico) operator handbook. Read the handbook for your firmware version on Read the Docs:
 
-## Build locally
+- [Release handbook — v1.0.0-rc.4](https://wsprrypico.readthedocs.io/en/v1.0.0-rc.4/)
+- [Development handbook — devel](https://wsprrypico.readthedocs.io/en/devel/)
 
-From the repository root, run:
+## For writers and developers
+
+Edit the Markdown files under `docs/` on the `devel` branch. To build and test the handbook locally, run these commands from the repository root.
 
 ```sh
 git submodule update --init --depth 1 firmware-source
@@ -14,10 +17,6 @@ make -C docs html
 docs/.venv/bin/python tests/test_image_delivery.py
 ```
 
-Open `docs/_build/html/index.html`. Sphinx validates the firmware’s contextual help links against the generated pages. The `firmware-source` submodule selects the exact firmware revision used for those checks.
+Open `docs/_build/html/index.html` to preview your changes. The build checks the pinned firmware’s help links against the rendered pages. See the [contribution guidelines](CONTRIBUTING.md) before submitting changes.
 
-## Versions and attribution
-
-Use `devel` for handbook changes. For a release handbook, tag the reviewed documentation commit with the matching firmware version. Set `recommended_firmware_version` in `docs/conf.py` when changing the release recommended by the installation guide. GitHub Actions builds the HTML artifact for branches and tags. Read the Docs hosts the public manual.
-
-The handbook source was moved from [WsprryPico at 0a819dfb](https://github.com/WsprryPi/WsprryPico/tree/0a819dfb3d39b2fe0f3be24811835fcde8fcaef6/docs). Original contributions use the [MIT license](LICENSE.md). See the [third-party notices](THIRD_PARTY_NOTICES.md) for artwork and adapted material.
+Original contributions use the [MIT license](LICENSE.md). Artwork and adapted material are covered in the [third-party notices](THIRD_PARTY_NOTICES.md).
