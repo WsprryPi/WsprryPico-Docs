@@ -76,12 +76,6 @@ Use [Fleet settings controls](connect.md#usb-access-without-wi-fi) to manage the
 
 6. Type uppercase `INFO` in the command box and click **Send**. Console commands are case-sensitive. Wait for the JSON reply. Scroll **inside the terminal output** back to the start to find `"ok":true` and `device_id`. Use the [diagnostic field guide](#read-the-address-and-web-service-status) below. Before sending another command, wait for the current reply to finish.
 
-   ```{figure} _static/images/usb-browser-info.jpg
-   :alt: Advanced browser terminal showing an INFO command and the beginning of a real Pico JSON diagnostic reply, with ok true and device_id fields.
-
-   A connected Pico answering INFO in Chrome on macOS. Diagnostic values depend on your Pico's settings and state.
-   ```
-
    ```{figure} _static/images/usb-windows-info.png
    :alt: Windows Chrome Advanced terminal showing uppercase INFO and a real successful Pico reply with the device_id field.
 
